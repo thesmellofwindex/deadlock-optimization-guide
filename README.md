@@ -5,15 +5,22 @@ All sections are listed from least involved to most involved (with diminishing r
 Guide is focused around Windows and Nvidia
 
 ## Benchmarks
-> The demo I chose was extremely taxing, a massive team fight with several ults at once. Both benchmarks were recorded at 1920x1080 
+> The demo I chose was extremely taxing, a massive team fight with several ults at once. Both benchmarks were recorded at 1920x1080
+
 Before: Avg. 101.4, P1 67.1
+
 After: Avg. 136.7, P1 93.5
+
+  Avg. 34.8% increase, P1 39.3% increase
+
 > PC Specs:
+> 
 > Intel i5 14400f
+> 
 > RTX 5060
+> 
 > 32GB Ram
 
-Avg. 34.8% increase, P1 39.3% increase
 
 DO NOT RUN RANDOM RANDOM SCRIPTS TO “OPTIMIZE” YOUR PC
 
