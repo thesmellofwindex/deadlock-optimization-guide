@@ -4,19 +4,30 @@ All sections are listed from least involved to most involved (with diminishing r
 
 Guide is focused around Windows and Nvidia
 
+## Benchmarks
+> The demo I chose was extremely taxing, a massive team fight with several ults at once. Both benchmarks were recorded at 1920x1080 
+Before: Avg. 101.4, P1 67.1
+After: Avg. 136.7, P1 93.5
+> PC Specs:
+> Intel i5 14400f
+> RTX 5060
+> 32GB Ram
+
+Avg. 34.8% increase, P1 39.3% increase
+
 DO NOT RUN RANDOM RANDOM SCRIPTS TO “OPTIMIZE” YOUR PC
 
 I recommend reading through the guide first, and then choosing what you want to do afterwards. 
 
 [In Game Settings](#in-game-settings)
 
+[GPU Settings](#nvidia-gpu-settings)
+
 [Windows](#windows)
 
 [Config](#config)
 
 [Mods](#mods)
-
-[GPU Settings](#nvidia-gpu-settings)
 
 [BIOS](#bios)
 
@@ -61,6 +72,42 @@ Rendering: DX11
 Nvidia Reflex: On
 
 
+## Nvidia GPU Settings
+Set monitor to highest refresh rate, enable G-Sync if supported
+
+Power Management Mode: Prefer Maximum Performance
+
+Low Latency Mode: Software Controlled
+
+Texture Filtering - Quality: High Performance
+
+Texture Filtering - Trilinear Optimization: Yes
+
+Texture Filtering - Anisotropic Optimization: Yes
+
+Vertical Sync: Off/Software Controlled
+
+
+## Windows
+Update Drivers (GPU, CPU Chipset)
+
+Ensure Game Mode, HAGS, Resizable Bar, and Windowed Optimizations (if you use Borderless Window) are enabled
+
+Disable Overlays (Steam, Discord, Etc)
+
+Close Unused Programs (Web Browser, Discord, Etc.)
+
+Disable unneeded background process (Third party apps like game launchers)/disable start up programs
+
+Debloat Windows (Make a restore point!) Chris Titus Tool and ShutUp10
+
+
+## BIOS
+Update BIOS if not on latest version already
+
+Ensure XMP and Resizable Bar (If supported) are enabled
+
+
 ## Config
 [OptimizationLock](https://github.com/Sqooky/OptimizationLock) has several options are regularly updated. I recommend looking here first. 
 
@@ -80,6 +127,7 @@ Nvidia Reflex: On
 >
 > Set as Read Only
 
+
 ## Mods
 > Make a folder in: **Deadlock Install Location** \ game\ citadel \ called Addons
 > 
@@ -95,45 +143,10 @@ Nvidia Reflex: On
   
 [Vindicta Scope Downscale](https://github.com/Sqooky/OptimizationLock/tree/main/Performance%20Improving%20Mods/Vindicta%20Scope%20Downscale)
 
-[Clutter Be Gone](https://github.com/Sqooky/OptimizationLock/tree/main/Performance%20Improving%20Mods/Clutter%20be%20Gone)
+[CompLock](https://deadlockconfig.com/) HUD++, Soundstack Cap, Low Detail Map + Brighter Lighting. Particle Pruning
 
-[Potato Lock Hero Texture (Breaks Lighting)](https://gamebanana.com/mods/692484)
+[LOD Pack](https://github.com/thesmellofwindex/deadlock-lod) (My mod pack)
 
-[LOD Pack](https://github.com/thesmellofwindex/deadlock-lod) (My mod pack, currently a WIP)
-
-## Windows
-Update Drivers (GPU, CPU Chipset)
-
-Ensure Game Mode, HAGS, Resizable Bar, and Windowed Optimizations (if you use Borderless Window) are enabled
-
-Disable Overlays (Steam, Discord, Etc)
-
-Close Unused Programs (Web Browser, Discord, Etc.)
-
-Disable unneeded background process (Third party apps like game launchers)/disable start up programs
-
-Debloat Windows (Make a restore point!) Chris Titus Tool and ShutUp10
-
-
-## Nvidia GPU Settings
-Set monitor to highest refresh rate, enable G-Sync if supported
-
-Power Management Mode: Prefer Maximum Performance
-
-Low Latency Mode: Software Controlled
-
-Texture Filtering - Quality: High Performance
-
-Texture Filtering - Trilinear Optimization: Yes
-
-Texture Filtering - Anisotropic Optimization: Yes
-
-Vertical Sync: Off/Software Controlled
-
-## BIOS
-Update BIOS if not on latest version already
-
-Ensure XMP and Resizable Bar (If supported) are enabled
 
 ## Overclocking
 Can be pretty intimidating, I’ll link a guide as it’s an involved process and not one size fits all
